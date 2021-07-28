@@ -9,10 +9,18 @@ player speed var, enemy speed var, wasd control functions,
 
 - add details to the functions
 
-eg var playerXpos = num
+var playerXpos = num
+var playerYpos = num
 playerSpeed = num 
-enemySpeed = num
+obstacleSpeed = num
 
 function,
 playermove
-enemymove
+if keypressed == true w   
+then change playerXpos by playerXspeed
+ makeObsticle
+get all Obstacle variables
+create Obstacle object that holds variables
+
+Event
+KeyW 
