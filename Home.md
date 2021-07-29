@@ -16,6 +16,7 @@ obstacleSpeed = num
 
 function,
 playermove
+colorRect()
 if keypressed == true w   
 then change playerXpos by playerXspeed
  makeObsticle
